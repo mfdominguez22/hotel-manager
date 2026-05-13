@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfCliente xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Cliente>
+    <DNI>12863721Q</DNI>
+    <Nombre>Pepe Pépez</Nombre>
+    <Telefono>91823634</Telefono>
+    <Email>pepepepez@gmail.com</Email>
+  </Cliente>
+  <Cliente>
+    <DNI>832746345</DNI>
+    <Nombre>Manolo</Nombre>
+    <Telefono>918237134</Telefono>
+    <Email>csdiufybvdfh</Email>
+  </Cliente>
+</ArrayOfCliente>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfComodidad xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Comodidad>
+    <Nombre>Caja Fuerte</Nombre>
+    <Descripcion>Seguridad para objetos de valor</Descripcion>
+  </Comodidad>
+  <Comodidad>
+    <Nombre>TV</Nombre>
+    <Descripcion>Televisión por cable</Descripcion>
+  </Comodidad>
+  <Comodidad>
+    <Nombre>Wifi</Nombre>
+    <Descripcion>Intelnet</Descripcion>
+  </Comodidad>
+</ArrayOfComodidad>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfHabitacion xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Habitacion>
+    <Numero>101</Numero>
+    <Tipo>Individual</Tipo>
+    <UltimaRenovacion>2025-12-15T00:00:00</UltimaRenovacion>
+    <UltimaReserva>2025-12-15T00:00:00</UltimaReserva>
+    <Comodidades>
+      <Comodidad>
+        <Nombre>TV</Nombre>
+        <Descripcion>Televisión por cable</Descripcion>
+      </Comodidad>
+    </Comodidades>
+  </Habitacion>
+  <Habitacion>
+    <Numero>102</Numero>
+    <Tipo>Doble</Tipo>
+    <UltimaRenovacion>2025-12-16T00:00:00</UltimaRenovacion>
+    <UltimaReserva>2025-12-17T00:00:00</UltimaReserva>
+    <Comodidades>
+      <Comodidad>
+        <Nombre>Caja Fuerte</Nombre>
+        <Descripcion>Seguridad para objetos de valor</Descripcion>
+      </Comodidad>
+      <Comodidad>
+        <Nombre>TV</Nombre>
+        <Descripcion>Televisión por cable</Descripcion>
+      </Comodidad>
+      <Comodidad>
+        <Nombre>Wifi</Nombre>
+        <Descripcion>Intelnet</Descripcion>
+      </Comodidad>
+    </Comodidades>
+  </Habitacion>
+  <Habitacion>
+    <Numero>302</Numero>
+    <Tipo>Matrimonial</Tipo>
+    <UltimaRenovacion>2025-12-16T00:00:00</UltimaRenovacion>
+    <UltimaReserva>2025-12-17T00:00:00</UltimaReserva>
+    <Comodidades>
+      <Comodidad>
+        <Nombre>Caja Fuerte</Nombre>
+        <Descripcion>Seguridad para objetos de valor</Descripcion>
+      </Comodidad>
+      <Comodidad>
+        <Nombre>TV</Nombre>
+        <Descripcion>Televisión por cable</Descripcion>
+      </Comodidad>
+      <Comodidad>
+        <Nombre>Wifi</Nombre>
+        <Descripcion>Intelnet</Descripcion>
+      </Comodidad>
+    </Comodidades>
+  </Habitacion>
+  <Habitacion>
+    <Numero>303</Numero>
+    <Tipo>Matrimonial</Tipo>
+    <UltimaRenovacion>2025-12-15T00:00:00</UltimaRenovacion>
+    <UltimaReserva>2025-12-16T00:00:00</UltimaReserva>
+    <Comodidades>
+      <Comodidad>
+        <Nombre>TV</Nombre>
+        <Descripcion>Televisión por cable</Descripcion>
+      </Comodidad>
+    </Comodidades>
+  </Habitacion>
+</ArrayOfHabitacion>
